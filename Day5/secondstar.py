@@ -1,6 +1,7 @@
 from collections import deque
 from functools import partial
 
+
 def button_add(button, cur):
     return button if cur == "0" else cur + button
 

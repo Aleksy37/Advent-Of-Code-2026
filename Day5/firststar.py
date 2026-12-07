@@ -1,5 +1,6 @@
-from itertools import product
 from functools import partial
+from itertools import product
+
 
 def button_add(button, cur):
     return button if cur == "0" else cur + button
